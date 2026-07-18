@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 253b70d69389fce46829a1725f4472b0, type: 3}
+  m_Name: FireBreath
+  m_EditorClassIdentifier: Assembly-CSharp::BossAttackData
+  attackName: Fire Breath
+  attackType: 1
+  attackPrefab: {fileID: 1634767862067424, guid: e3df34fbeb3517b4f82040356e1af3f5, type: 3}
+  spawnDelay: 0.5
+  spawnOffset: {x: 0, y: 0, z: 0}
+  damage: 20
+  attackColor: {r: 1, g: 0, b: 0, a: 1}
+  warningDuration: 1
