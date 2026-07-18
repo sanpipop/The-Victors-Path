@@ -3,10 +3,6 @@
 # 🗡️ The Victor's Path (Fantasy Run)
 **An Action-Packed 3D Infinite Combat-Runner Game Built with Unity**
 
-[![Unity Version](https://img.shields.io/badge/Unity-2022.3%2B-black?style=flat-square&logo=unity)](https://unity.com/)
-[![Language](https://img.shields.io/badge/C%23-Programming-blue?style=flat-square&logo=c-sharp)](https://docs.microsoft.com/en-us/dotnet/csharp/)
-[![Architecture](https://img.shields.io/badge/Architecture-Data--Driven-brightgreen?style=flat-square)](#)
-
 *Endless Running meets Tactical Combat and Epic Boss Battles.*
 
 </div>
